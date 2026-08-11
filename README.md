@@ -17,12 +17,17 @@ java-design/
 │   ├── BookShelfIterator.java
 │   ├── Iterator.java
 │   └── Main.java
-└── adapter/            # Adapterパターン
-    ├── Banner.java                 # Adaptee (適合される側)
-    ├── Print.java                  # Target (対象インターフェース)
-    ├── PrintBannerInheritance.java # Adapter (継承を使うクラス)
-    ├── PrintBannerDelegation.java  # Adapter (委譲を使うクラス)
-    └── Main.java                   # 動作確認用メインクラス
+├── adapter/            # Adapterパターン
+│   ├── Banner.java                 # Adaptee (適合される側)
+│   ├── Print.java                  # Target (対象インターフェース)
+│   ├── PrintBannerInheritance.java # Adapter (継承を使うクラス)
+│   ├── PrintBannerDelegation.java  # Adapter (委譲を使うクラス)
+│   └── Main.java                   # 動作確認用メインクラス
+└── template_method/    # Template Methodパターン
+    ├── AbstractDisplay.java # AbstractClass (処理の枠組みを定義する抽象クラス)
+    ├── CharDisplay.java     # ConcreteClass (文字表示の具象クラス)
+    ├── StringDisplay.java   # ConcreteClass (文字列表示の具象クラス)
+    └── Main.java            # 動作確認用メインクラス
 ```
 
 ## コンパイルと実行方法
@@ -59,3 +64,12 @@ java adapter/Main.java
 
 ```
 
+### 4. Template Method パターン
+```bash
+# コンパイル
+javac -d out/template_method template_method/*.java
+
+# 実行
+java template_method/Main.java
+
+```
