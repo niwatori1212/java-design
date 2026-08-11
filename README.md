@@ -10,13 +10,19 @@ java-design/
 ├── out/                # コンパイル後の .class ファイル出力フォルダ（自動作成）
 ├── hello-world/
 │   └── HelloWorld.java # Java動作確認用
-└── iterator/           # Iteratorパターン
-    ├── Aggregate.java
-    ├── Book.java
-    ├── BookShelf.java
-    ├── BookShelfIterator.java
-    ├── Iterator.java
-    └── Main.java
+├── iterator/           # Iteratorパターン
+│   ├── Aggregate.java
+│   ├── Book.java
+│   ├── BookShelf.java
+│   ├── BookShelfIterator.java
+│   ├── Iterator.java
+│   └── Main.java
+└── adapter/            # Adapterパターン
+    ├── Banner.java                 # Adaptee (適合される側)
+    ├── Print.java                  # Target (対象インターフェース)
+    ├── PrintBannerInheritance.java # Adapter (継承を使うクラス)
+    ├── PrintBannerDelegation.java  # Adapter (委譲を使うクラス)
+    └── Main.java                   # 動作確認用メインクラス
 ```
 
 ## コンパイルと実行方法
@@ -40,5 +46,15 @@ javac -d out/iterator iterator/*.java
 
 # 実行
 java iterator/Main.java
+
+```
+
+### 3. Adapter パターン
+```bash
+# コンパイル
+javac -d out/adapter adapter/*.java
+
+# 実行
+java adapter/Main.java
 
 ```
