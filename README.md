@@ -58,3 +58,4 @@ javac -d out/adapter adapter/*.java
 java adapter/Main.java
 
 ```
+
