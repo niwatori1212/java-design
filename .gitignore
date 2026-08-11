@@ -1,0 +1,13 @@
+# Java コンパイル結果・出力ディレクトリ
+out/
+bin/
+target/
+build/
+
+# クラスファイル
+*.class
+
+# IDE関連
+.vscode/
+.idea/
+*.iml
